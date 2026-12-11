@@ -3,24 +3,57 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>3R Alarma — Descargar APK</title>
+  <meta name="description" content="Descarga 3R Alarma, una app Android para organizar horarios de entrada y salida por bloques." />
+  <meta name="theme-color" content="#2563eb" />
+  <title>3R Alarma — Descargar APK para Android</title>
   <style>
+    :root {
+      color-scheme: light;
+      --primary: #2563eb;
+      --primary-dark: #1d4ed8;
+      --text: #162032;
+      --muted: #4b5a72;
+      --border: #e2e8f0;
+      --surface: #ffffff;
+      --surface-soft: #f8fafc;
+      --success: #15803d;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
     body {
       font-family: system-ui, -apple-system, sans-serif;
       background: #f4f7fb;
-      color: #162032;
+      color: var(--text);
       margin: 0;
       padding: 24px;
       display: flex;
       justify-content: center;
     }
+    a:focus-visible, summary:focus-visible {
+      outline: 3px solid #93c5fd;
+      outline-offset: 3px;
+    }
     .card {
-      max-width: 440px;
+      max-width: 760px;
       width: 100%;
-      background: #ffffff;
+      background: var(--surface);
       border-radius: 20px;
-      padding: 24px;
+      padding: clamp(20px, 4vw, 32px);
       box-shadow: 0 10px 30px rgba(22, 32, 50, 0.08);
+    }
+    .hero {
+      max-width: 520px;
+      margin: 0 auto;
+    }
+    .legal-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 12px;
+      margin-top: 24px;
+    }
+    @media (min-width: 680px) {
+      .legal-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .legal-grid .wide { grid-column: 1 / -1; }
     }
     .badge {
       display: inline-block;
@@ -33,7 +66,10 @@
       margin-bottom: 12px;
     }
     h1 { margin: 0 0 8px; font-size: 24px; }
-    p { color: #4b5a72; line-height: 1.5; margin: 0 0 18px; }
+    h2 { margin: 0 0 12px; font-size: 18px; }
+    h3 { margin: 18px 0 8px; font-size: 16px; }
+    p { color: var(--muted); line-height: 1.6; margin: 0 0 18px; }
+    small { color: #64748b; }
     .btn {
       display: block;
       text-align: center;
@@ -68,7 +104,52 @@
       color: #475569;
     }
     ol { padding-left: 20px; color: #334155; line-height: 1.6; margin: 0; }
-    .meta { font-size: 13px; color: #64748b; margin-top: 18px; }
+    ul { color: #334155; line-height: 1.6; }
+    .meta { font-size: 13px; color: #64748b; margin: 12px 0 0; }
+    .notice {
+      border: 1px solid #fde68a;
+      background: #fffbeb;
+      border-radius: 12px;
+      padding: 12px 14px;
+      color: #78350f;
+      font-size: 13px;
+      line-height: 1.5;
+      margin: 14px 0;
+    }
+    details {
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      background: var(--surface-soft);
+      overflow: hidden;
+    }
+    details summary {
+      cursor: pointer;
+      list-style: none;
+      padding: 16px;
+      font-weight: 700;
+      color: #1e293b;
+    }
+    details summary::-webkit-details-marker { display: none; }
+    details summary::after {
+      content: "+";
+      float: right;
+      color: var(--primary);
+      font-size: 20px;
+      line-height: 20px;
+    }
+    details[open] summary::after { content: "−"; }
+    .details-content {
+      border-top: 1px solid var(--border);
+      padding: 16px;
+      background: var(--surface);
+    }
+    .details-content p, .details-content li {
+      color: #334155;
+      font-size: 14px;
+    }
+    .details-content ul { padding-left: 20px; }
+    .text-link { color: var(--primary-dark); font-weight: 700; }
+    .muted-warning { color: #9a3412; }
 
     /* Bloque inferior de autor / contacto */
     .author-box {
@@ -122,32 +203,126 @@
     .wa-link:hover {
       background: #bbf7d0;
     }
+    .footer-links {
+      margin-top: 18px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 8px 16px;
+      font-size: 13px;
+      text-align: center;
+    }
+    .footer-links a { color: #475569; }
   </style>
 </head>
 <body>
   <main class="card">
-    <span class="badge">Versión 1.0.0 · Android</span>
-    <h1>Alarmas por Bloque</h1>
-    <p>Organiza tus horarios de entrada y salida por bloque con tono o mensaje hablado.</p>
+    <div class="hero">
+      <span class="badge">Versión 1.0.0 · Android</span>
+      <h1>Alarmas por Bloque</h1>
+      <p>Organiza tus horarios de entrada y salida por bloque con tono o mensaje hablado.</p>
 
-    <a class="btn" href="https://drive.google.com/file/d/11njA9-KKo_edM3DLofiHpbPqW-B6n9KS/view?usp=drive_link" download>
-      Descargar APK
-    </a>
+      <a class="btn" href="https://drive.google.com/file/d/1J1_bFiw2b-8pqFHTVVg_0XoULdh5f2V8/view?usp=sharing" download="3R-Alarma-v1.0.0.apk">
+        Descargar APK
+      </a>
 
-    <div class="qr-box">
-      <img src="./3RAlarma.jpeg" alt="Código QR para descargar Alarmas por Bloque" />
-      <span>Escanea desde otro celular para abrir y descargar la app</span>
+      <div class="notice muted-warning" role="alert">
+        <strong>Antes de distribuir públicamente:</strong> sustituye esta compilación de prueba por el APK release firmado
+        y verifica su integridad. Android puede mostrar una advertencia al instalar aplicaciones externas.
+      </div>
+
+      <div class="qr-box">
+        <img src="./3RAlarma.jpeg" alt="Código QR para descargar Alarmas por Bloque" />
+        <span>Escanea desde otro celular para abrir y descargar la app</span>
+      </div>
+
+      <strong>¿Cómo instalar en Android?</strong>
+      <ol>
+        <li>Toca <strong>Descargar APK</strong> y espera a que termine.</li>
+        <li>Abre el archivo desde la notificación o tu carpeta <em>Descargas</em>.</li>
+        <li>Si Android lo solicita, activa <em>Permitir desde esta fuente</em> e instala.</li>
+      </ol>
+
+      <p class="meta">Incluye un periodo de prueba de 15 días. Las funciones disponibles pueden variar según la versión instalada.</p>
+      <p class="meta">Última actualización de esta página: 10 de diciembre de 2026.</p>
     </div>
 
-    <strong>¿Cómo instalar en Android?</strong>
-    <ol>
-      <li>Toca <strong>Descargar APK</strong> y espera a que termine.</li>
-      <li>Abre el archivo desde la notificación o tu carpeta <em>Descargas</em>.</li>
-      <li>Si Android lo solicita, activa <em>Permitir desde esta fuente</em> e instala.</li>
-    </ol>
+    <section class="legal-grid" aria-label="Información legal y privacidad">
+      <details id="privacidad">
+        <summary>Aviso de privacidad</summary>
+        <div class="details-content">
+          <p><strong>Responsable:</strong> Ing. Román Ramírez Ruiz, México.</p>
 
-    <p class="meta">Incluye periodo de prueba de 15 días. Actualiza usando la misma versión firmada para conservar tus bloques.</p>
-    <p class="meta">Desarrollado en 2026.</p>
+          <h3>Datos que pueden tratarse</h3>
+          <ul>
+            <li>Horarios, bloques y preferencias configuradas dentro de la app.</li>
+            <li>Configuración del dispositivo y datos técnicos necesarios para el funcionamiento o diagnóstico.</li>
+            <li>Datos proporcionados voluntariamente al solicitar soporte.</li>
+          </ul>
+
+          <h3>Finalidades</h3>
+          <p>Los datos se utilizan para mostrar y ejecutar las alarmas, conservar preferencias, atender solicitudes de soporte, corregir errores y mejorar la estabilidad del servicio.</p>
+
+          <h3>Servicios, conservación y terceros</h3>
+          <p>Si la app utiliza Firebase u otros proveedores tecnológicos, los datos pueden procesarse en los servicios contratados por el responsable. Antes de la publicación debe verificarse y documentarse qué servicio se utiliza, dónde se almacenan los datos y durante cuánto tiempo.</p>
+
+          <h3>Derechos y revocación</h3>
+          <p>Para solicitar acceso, rectificación, cancelación u oposición de datos, retirar un consentimiento o solicitar la eliminación de información asociada, utiliza el canal de soporte indicado abajo. Se conservará únicamente la información necesaria para acreditar la solicitud y cumplir obligaciones legales aplicables.</p>
+
+          <h3>Contacto</h3>
+          <p><strong>Correo de soporte:</strong> <span class="muted-warning">Pendiente de configurar</span>. Puedes usar también WhatsApp y se registrará el correo oficial antes de publicar.</p>
+
+          <p><small>Versión legal 1.0 · 10 de diciembre de 2026. Este aviso debe revisarse cuando cambien los servicios, permisos o tratamiento de datos.</small></p>
+        </div>
+      </details>
+
+      <details id="terminos">
+        <summary>Términos y condiciones</summary>
+        <div class="details-content">
+          <h3>Uso de la aplicación</h3>
+          <p>Al instalar o utilizar Alarmas por Bloque, aceptas utilizarla conforme a las leyes aplicables y sin interferir con su funcionamiento o el de servicios de terceros.</p>
+
+          <h3>Periodo de prueba</h3>
+          <p>La aplicación ofrece un periodo de prueba de 15 días, sujeto a las condiciones establecidas en la versión instalada. El vencimiento, los datos locales y las funciones disponibles deben comunicarse claramente dentro de la app.</p>
+
+          <h3>Limitaciones</h3>
+          <p>El usuario es responsable de verificar que las alarmas sean adecuadas para su necesidad. El sistema operativo, permisos, batería, modo silencioso, reinicios o restricciones del fabricante pueden afectar su ejecución. La aplicación no garantiza que una alarma se active en todas las circunstancias.</p>
+
+          <h3>Soporte y cambios</h3>
+          <p>El responsable podrá corregir errores, actualizar o modificar funciones y actualizar estos términos. Los cambios relevantes se comunicarán por esta página o desde la aplicación.</p>
+
+          <h3>Responsabilidad</h3>
+          <p>El uso se realiza bajo responsabilidad del usuario. En la medida permitida por la ley, el responsable no responderá por daños derivados del uso indebido, fallas ajenas a su control o pérdida de datos no causada directamente por la aplicación.</p>
+
+          <p><small>Versión 1.0 · 10 de diciembre de 2026.</small></p>
+        </div>
+      </details>
+
+      <details id="eliminacion" class="wide">
+        <summary>Solicitar eliminación de datos</summary>
+        <div class="details-content">
+          <p>Puedes solicitar la eliminación de tus datos personales o de una cuenta asociada. Antes de publicar, configura el canal oficial de correo y, si la app usa una cuenta o proveedor externo, la ruta dentro de la aplicación.</p>
+
+          <h3>Información necesaria</h3>
+          <ul>
+            <li>Nombre o identificador usado en la app.</li>
+            <li>Correo o teléfono utilizado para soporte.</li>
+            <li>Descripción exacta de los datos que deseas eliminar.</li>
+            <li>Información razonable que permita verificar tu identidad.</li>
+          </ul>
+
+          <h3>Proceso previsto</h3>
+          <ol>
+            <li>Envía la solicitud por el canal oficial de soporte.</li>
+            <li>Verificaremos la identidad y, en su caso, solicitaremos datos adicionales.</li>
+            <li>Confirmaremos qué datos pueden eliminarse y cuáles deben conservarse temporalmente por obligación legal o seguridad.</li>
+            <li>Responderemos dentro de los plazos aplicables y notificaremos la eliminación completada.</li>
+          </ol>
+
+          <p><strong>Correo de solicitudes:</strong> <span class="muted-warning">Pendiente de configurar</span></p>
+        </div>
+      </details>
+    </section>
 
     <footer class="author-box">
       <div class="profile-slot">
@@ -156,6 +331,7 @@
 
       <div class="author-info">
         <div class="author-name">Ing. Román Ramírez Ruiz</div>
+        <div class="meta"><strong>Correo de soporte:</strong> Pendiente de configurar</div>
         <a class="wa-link" href="https://wa.me/529191336529" target="_blank" rel="noopener noreferrer">
           <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
             <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2zm5.82 14.02c-.24.68-1.41 1.3-1.93 1.38-.5.08-1.13.11-1.82-.11-.42-.13-.96-.31-1.65-.61-2.9-1.25-4.79-4.18-4.94-4.37-.15-.19-1.18-1.57-1.18-3s.75-2.23 1.02-2.53c.27-.3.59-.38.79-.38.2 0 .4 0 .57.01.18.01.43-.07.67.51.24.58.82 2 .89 2.15.07.15.12.32.02.52-.1.2-.15.32-.3.5-.15.17-.31.39-.45.52-.15.15-.3.31-.13.61.17.3.77 1.27 1.65 2.06 1.13 1.01 2.09 1.32 2.39 1.47.3.15.48.12.66-.07.18-.2.76-.88.96-1.18.2-.3.4-.25.67-.15.27.1 1.73.82 2.03.97.3.15.5.22.57.35.08.12.08.72-.16 1.4z"/>
@@ -164,6 +340,14 @@
         </a>
       </div>
     </footer>
+
+    <nav class="footer-links" aria-label="Documentos legales">
+      <a href="#privacidad">Aviso de privacidad</a>
+      <a href="#terminos">Términos y condiciones</a>
+      <a href="#eliminacion">Eliminación de datos</a>
+    </nav>
+
+    <p class="meta" style="text-align: center;">© 2026 Ing. Román Ramírez Ruiz. Todos los derechos reservados.</p>
   </main>
 </body>
 </html>
